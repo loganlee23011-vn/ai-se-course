@@ -1,0 +1,5 @@
+chromadb
+sentence-transformers
+transformers
+# Note: For PyTorch, install a CPU-only wheel if you don't have matching CUDA drivers:
+# python -m pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cpu
